@@ -4,7 +4,7 @@ Programa de gestión para pymes de [PCPYME](https://www.pcpyme.cl/gestoapp.html)
 
 **[Descargar GestoApp 5.0.0-beta2](https://github.com/soportepcpyme-lgtm/gestoapp-descargas/releases/download/v5.0.0-beta2/GestoApp_Escritorio_Setup_5.0.0-beta2.exe)** (55 MB, Windows 10 u 11 de 64 bits)
 
-> Versión de prueba por invitación. Haz un respaldo antes de usarla con datos reales.
+> Versión de prueba. Haz un respaldo antes de usarla con datos reales.
 
 ## Instalación
 
